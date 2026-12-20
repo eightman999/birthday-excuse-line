@@ -2,8 +2,8 @@ import os
 from pathlib import Path
 
 LINE = (
-    "I didn't forget your birthday; I was saving my wish so it would not "
-    "have to compete with everyone else's on the day."
+    "I didn't forget your birthday — I strategically delayed my "
+    "celebration so yours would be the only party happening this week."
 )
 
 
